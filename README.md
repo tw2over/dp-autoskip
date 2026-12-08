@@ -44,9 +44,9 @@ Open the toolbar menu to enable or disable intro skipping and next-episode playb
 
 ## Special Thanks
 
-**Levi (Cognu)** — This project was created especially for our friend Levi. Thanks for being the inspiration behind dp-autoskip!
+**COGNU // LEVI** — The original inspiration behind dp-autoskip.
 
-Made for a friend. Shared with everyone. 💙
+**Built for Cognu. Released for everyone.**
 
 ## License
 
