@@ -44,13 +44,8 @@ Open the toolbar menu to enable or disable intro skipping and next-episode playb
 
 ## Special Thanks
 
-**COGNU** — Original inspiration behind dp-autoskip.
-
-**Adrenaline — Esqueça Tudo**
-
-Alfredo · Levi · Guilherme · Junior · Rai · Viktor · Vinicius · NGSK
-
-Built for the crew. Released for everyone.
+Alfredo(Sgt.Fred) · Levi(Cognu) · Guilherme(telinh0) · Junior(Juniorocks77)  
+Viktor(vikzin) · Vinicius(Vini)
 
 ## License
 
