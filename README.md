@@ -47,6 +47,8 @@ Open the toolbar menu to enable or disable intro skipping and next-episode playb
 Alfredo(Sgt.Fred) · Levi(Cognu) · Guilherme(telinh0) · Junior(Juniorocks77)  
 Viktor(vikzin) · Vinicius(Vini)
 
+*Built for the crew. Engineered for everyone.*
+
 ## License
 
 [MIT](LICENSE) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md)
