@@ -1,18 +1,12 @@
 # Changelog
 
-## 1.0.2
-- Separate intro, native credits skip and next-episode controls.
-- Preserve master switch and local settings.
-- Native credits detection requires live validation.
+## 1.0 — continuous updates
 
-## 1.0.1
-- Target the next-episode play icon directly, with a native tile retry.
-- Require visible episode metadata before advancing.
-- Preserve intro skipping and local preferences.
-- Pending live playback validation.
+- Independent Skip Intro, Skip Credits and Auto Next Episode controls.
+- Playback and About navigation.
+- Special thanks to Levi (Cognu).
+- ZIP-only distribution.
+- Local preferences and open Shadow DOM support.
+- Live playback validation pending.
 
-## 1.0.0
-- Based on the 0.3.1 playback engine.
-- Native selectors and open Shadow DOM support.
-- Local preferences and toolbar controls.
-- Removed diagnostic logs.
+Earlier development history is retained in Git commits.
