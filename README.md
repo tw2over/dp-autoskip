@@ -21,7 +21,7 @@ Automatic intro skipping and next-episode playback for Disney+.
 
 ## Development build
 
-v1.0.1 improves next-episode activation and is awaiting live playback validation. [Download test ZIP](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip).
+v1.0.2 adds independent playback controls, Playback and About navigation, and a special thanks to Levi (Cognu). Live playback validation is pending. [Download test ZIP](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip).
 
 ## Downloads
 
