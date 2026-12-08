@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"dp-autoskip","version":"1.0.0","description":"Automatically skip intros and credits on Disney+.","permissions":["storage"],"action":{"default_title":"dp-autoskip","default_popup":"popup.html"},"content_scripts":[{"matches":["https://*.disneyplus.com/*"],"js":["content.js"],"run_at":"document_idle","all_frames":true}]}
