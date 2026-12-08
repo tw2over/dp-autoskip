@@ -8,29 +8,20 @@
 
 Automatic intro skipping and next-episode playback for Disney+.
 
-![Version](https://img.shields.io/badge/version-1.0.0-64748b?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0-64748b?style=flat-square)
 ![Chrome](https://img.shields.io/badge/Chrome-MV3-64748b?style=flat-square&logo=googlechrome&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-64748b?style=flat-square)
 ![Privacy](https://img.shields.io/badge/privacy-local-64748b?style=flat-square)
 
-[![Download ZIP](https://img.shields.io/badge/Download-ZIP-405b85?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tw2over/dp-autoskip/archive/refs/tags/v1.0.0.zip)
-[![Download CRX](https://img.shields.io/badge/Download-CRX-405b85?style=for-the-badge)](https://github.com/tw2over/dp-autoskip/releases/download/v1.0.0/dp-autoskip.crx)
-[![Releases](https://img.shields.io/badge/GitHub-Releases-252e3d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tw2over/dp-autoskip/releases)
+[![Download ZIP](https://img.shields.io/badge/Download-ZIP-405b85?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip)
 
 </div>
 
-## Development build
-
-v1.0.2 adds independent playback controls, Playback and About navigation, and a special thanks to Levi (Cognu). Live playback validation is pending. [Download test ZIP](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip).
-
 ## Downloads
 
-| Version | Format | Download |
-| --- | --- | --- |
-| 1.0.0 | ZIP · unpacked extension | [Download ZIP](https://github.com/tw2over/dp-autoskip/archive/refs/tags/v1.0.0.zip) |
-| 1.0.0 | CRX · signed package | [Download CRX](https://github.com/tw2over/dp-autoskip/releases/download/v1.0.0/dp-autoskip.crx) |
+**Version 1.0 — continuously updated.** [Download latest ZIP](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip).
 
-Downloads are pinned to v1.0.0. See [release notes](https://github.com/tw2over/dp-autoskip/releases/tag/v1.0.0).
+Playback controls and next-episode detection are awaiting live validation. ZIP is the only supported distribution format.
 
 ## Features
 
@@ -46,10 +37,6 @@ Downloads are pinned to v1.0.0. See [release notes](https://github.com/tw2over/d
 3. Enable **Developer mode** and select **Load unpacked**.
 4. Select the folder containing `manifest.json`.
 5. Pin the extension and refresh Disney+.
-
-### Signed CRX
-
-The signed `dp-autoskip.crx` package is intended for distribution via [Releases](https://github.com/tw2over/dp-autoskip/releases). Chrome may block off-store CRX installation; use the ZIP method above if needed.
 
 ## Usage
 
