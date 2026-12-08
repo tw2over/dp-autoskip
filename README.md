@@ -33,6 +33,10 @@ Automatic intro skipping and next-episode playback for Disney+.
 4. Select the folder containing `manifest.json`.
 5. Pin the extension and refresh Disney+.
 
+### Signed CRX
+
+The signed `dp-autoskip.crx` package is intended for distribution via [Releases](https://github.com/tw2over/dp-autoskip/releases). Chrome may block off-store CRX installation; use the ZIP method above if needed.
+
 ## Usage
 
 Open the toolbar menu to enable or disable intro skipping and next-episode playback. Disney+ interface changes may affect compatibility.
