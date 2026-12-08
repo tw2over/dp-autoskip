@@ -1,21 +1,44 @@
+<div align="center">
+
 # dp-autoskip
 
-Lightweight Disney+ intro and credits skipper for Chrome and Edge.
+**Less waiting. More watching.**
 
-## Download
+Automatic intro skipping and next-episode playback for Disney+.
 
-[**Download ZIP**](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip) · [Releases](https://github.com/tw2over/dp-autoskip/releases)
+![Version](https://img.shields.io/badge/version-1.0.0-64748b?style=flat-square)
+![Chrome](https://img.shields.io/badge/Chrome-MV3-64748b?style=flat-square&logo=googlechrome&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-64748b?style=flat-square)
+![Privacy](https://img.shields.io/badge/privacy-local-64748b?style=flat-square)
 
-## Install
-1. Download the repository ZIP (Code → Download ZIP) and extract it.
+[![Download ZIP](https://img.shields.io/badge/Download-ZIP-405b85?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip)
+[![Releases](https://img.shields.io/badge/GitHub-Releases-252e3d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tw2over/dp-autoskip/releases)
+
+</div>
+
+## Features
+
+- Skip intros automatically.
+- Advance when the next-episode card appears.
+- Independent playback controls and persistent local preferences.
+- No tracking, external services or runtime dependencies.
+
+## Installation
+
+1. Download the ZIP and extract it.
 2. Open `chrome://extensions` or `edge://extensions`.
-3. Enable Developer mode and choose Load unpacked.
-4. Select the extracted folder containing `manifest.json`.
-5. Pin dp-autoskip and refresh Disney+.
+3. Enable **Developer mode** and select **Load unpacked**.
+4. Select the folder containing `manifest.json`.
+5. Pin the extension and refresh Disney+.
 
-## Use
-Open the toolbar icon to enable or disable automatic intro skipping and next-episode playback. Credits are skipped only when the next-episode card appears.
+## Usage
 
-Settings are stored locally. No tracking or external dependencies. Disney+ UI changes may affect compatibility.
+Open the toolbar menu to enable or disable intro skipping and next-episode playback. Disney+ interface changes may affect compatibility.
 
-Independent project; not affiliated with Disney. MIT license.
+## License
+
+[MIT](LICENSE) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md)
+
+Independent project. Not affiliated with Disney.
+
+<div align="center"><sub>NGSK · dp-autoskip</sub></div>
