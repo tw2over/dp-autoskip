@@ -44,8 +44,8 @@ Open the toolbar menu to enable or disable intro skipping and next-episode playb
 
 ## Special Thanks
 
-Alfredo(Sgt.Fred) · Levi(Cognu) · Guilherme(telinh0) · Junior(Juniorocks77)  
-Viktor(vikzin) · Vinicius(Vini)
+Sgt.Fred · Cognu · telinh0 · Juniorocks77  
+vikzin · Vini
 
 ## License
 
