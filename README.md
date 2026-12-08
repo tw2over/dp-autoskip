@@ -18,6 +18,15 @@ Automatic intro skipping and next-episode playback for Disney+.
 
 </div>
 
+## Downloads
+
+| Version | Format | Download |
+| --- | --- | --- |
+| 1.0.0 | ZIP · unpacked extension | [Download ZIP (main)](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip) |
+| 1.0.0 | CRX · signed package | Pending release upload · [Releases](https://github.com/tw2over/dp-autoskip/releases) |
+
+The main ZIP follows the current branch. Versioned packages will be available under Releases.
+
 ## Features
 
 - Skip intros automatically.
