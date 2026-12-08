@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const defaults = {enabled:true,intro:true,credits:true};
+  const defaults = {enabled:true,intro:true,credits:true,next:true};
   let settings = {...defaults}, ready = false;
   const clicked = new WeakMap();
   chrome.storage.onChanged.addListener((changes,area) => {
@@ -32,11 +32,14 @@
     return false;
   }
   function scan() {
-    if(!ready || !settings.enabled || !(settings.intro || settings.credits)) return;
+    if(!ready || !settings.enabled || !(settings.intro || settings.credits || settings.next)) return;
     const all = [...roots(document)];
-    if(settings.credits) for(const root of all) if(advance(root)) return;
-    if(settings.intro) for(const root of all) for(const el of root.querySelectorAll('[data-qa="skip-overlay.skipButton"]')) {
+    if(settings.next) for(const root of all) if(advance(root)) return;
+    if(settings.intro || settings.credits) for(const root of all) for(const el of root.querySelectorAll('[data-qa="skip-overlay.skipButton"]')) {
       const btn = el.shadowRoot?.querySelector('button') || el;
+      const label = [btn.textContent,btn.getAttribute('aria-label'),el.getAttribute('aria-label'),el.textContent].filter(Boolean).join(' ');
+      const isCredits = /credits|cr[eé]ditos|クレジット/i.test(label);
+      if(isCredits ? !settings.credits : !settings.intro) continue;
       if(!visible(btn)) {clicked.delete(el); continue;}
       if(Date.now() - (clicked.get(el)?.time || 0) < 1500) continue;
       clicked.set(el,{time:Date.now()});
