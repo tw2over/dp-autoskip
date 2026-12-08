@@ -7,3 +7,5 @@ body{width:310px;padding:12px;font-size:11px}header img{width:32px;height:32px}h
 
 /* Minimal finish */
 body{width:310px;padding:12px;font-size:11px}header{gap:8px}h1{font-size:15px;font-weight:600}section{border-radius:5px}label{padding:8px 10px}.switch{width:32px;height:18px}.switch:after{width:12px;height:12px}input:checked+.switch:after{transform:translateX(14px)}.thanks{padding:8px 0 2px}.thanks p{font-size:9px;line-height:1.55;overflow-wrap:anywhere}footer{letter-spacing:.4px}
+
+.thanks p{font-size:8px;white-space:nowrap;letter-spacing:-.15px;overflow-wrap:normal;text-align:center}
