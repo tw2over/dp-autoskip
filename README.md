@@ -4,7 +4,7 @@
 
 # dp-autoskip
 
-**Less waiting. More watching.**
+**Double shot. Zero noise.**
 
 Automatic intro skipping and next-episode playback for Disney+.
 
@@ -46,8 +46,6 @@ Open the toolbar menu to enable or disable intro skipping and next-episode playb
 
 Alfredo(Sgt.Fred) · Levi(Cognu) · Guilherme(telinh0) · Junior(Juniorocks77)  
 Viktor(vikzin) · Vinicius(Vini)
-
-*Built for the crew. Engineered for everyone.*
 
 ## License
 
