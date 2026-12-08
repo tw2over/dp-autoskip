@@ -4,7 +4,8 @@
 
 - Independent Skip Intro, Skip Credits and Auto Next Episode controls.
 - Playback and About navigation.
-- Special thanks to Levi (Cognu).
+- Special thanks to Cognu and the Adrenaline — Esqueça Tudo crew.
+- Compact typography and minimal popup layout.
 - ZIP-only distribution.
 - Local preferences and open Shadow DOM support.
 - Live playback validation pending.
