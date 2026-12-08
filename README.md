@@ -51,6 +51,12 @@ The signed `dp-autoskip.crx` package is intended for distribution via [Releases]
 
 Open the toolbar menu to enable or disable intro skipping and next-episode playback. Disney+ interface changes may affect compatibility.
 
+## Special Thanks
+
+**Levi (Cognu)** — This project was created especially for our friend Levi. Thanks for being the inspiration behind dp-autoskip!
+
+Made for a friend. Shared with everyone. 💙
+
 ## License
 
 [MIT](LICENSE) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md)
