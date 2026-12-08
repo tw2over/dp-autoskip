@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="icons/128.png" width="80" height="80" alt="dp-autoskip logo">
+
 # dp-autoskip
 
 **Less waiting. More watching.**
