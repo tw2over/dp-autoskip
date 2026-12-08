@@ -13,7 +13,8 @@ Automatic intro skipping and next-episode playback for Disney+.
 ![License](https://img.shields.io/badge/license-MIT-64748b?style=flat-square)
 ![Privacy](https://img.shields.io/badge/privacy-local-64748b?style=flat-square)
 
-[![Download ZIP](https://img.shields.io/badge/Download-ZIP-405b85?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip)
+[![Download ZIP](https://img.shields.io/badge/Download-ZIP-405b85?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tw2over/dp-autoskip/archive/refs/tags/v1.0.0.zip)
+[![Download CRX](https://img.shields.io/badge/Download-CRX-405b85?style=for-the-badge)](https://github.com/tw2over/dp-autoskip/releases/download/v1.0.0/dp-autoskip.crx)
 [![Releases](https://img.shields.io/badge/GitHub-Releases-252e3d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tw2over/dp-autoskip/releases)
 
 </div>
@@ -22,10 +23,10 @@ Automatic intro skipping and next-episode playback for Disney+.
 
 | Version | Format | Download |
 | --- | --- | --- |
-| 1.0.0 | ZIP · unpacked extension | [Download ZIP (main)](https://github.com/tw2over/dp-autoskip/archive/refs/heads/main.zip) |
-| 1.0.0 | CRX · signed package | Pending release upload · [Releases](https://github.com/tw2over/dp-autoskip/releases) |
+| 1.0.0 | ZIP · unpacked extension | [Download ZIP](https://github.com/tw2over/dp-autoskip/archive/refs/tags/v1.0.0.zip) |
+| 1.0.0 | CRX · signed package | [Download CRX](https://github.com/tw2over/dp-autoskip/releases/download/v1.0.0/dp-autoskip.crx) |
 
-The main ZIP follows the current branch. Versioned packages will be available under Releases.
+Downloads are pinned to v1.0.0. See [release notes](https://github.com/tw2over/dp-autoskip/releases/tag/v1.0.0).
 
 ## Features
 
