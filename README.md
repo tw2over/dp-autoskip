@@ -44,8 +44,7 @@ Open the toolbar menu to enable or disable intro skipping and next-episode playb
 
 ## Special Thanks
 
-Sgt.Fred · Cognu · telinh0 · Juniorocks77  
-vikzin · Vini
+Sgt.Fred · Cognu · telinh0 · Juniorocks77 · Rai · vikzin · Vini
 
 ## License
 
