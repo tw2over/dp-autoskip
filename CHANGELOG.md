@@ -6,6 +6,7 @@
 - Playback and About navigation.
 - Special thanks to Cognu and the Adrenaline — Esqueça Tudo crew.
 - Compact typography and minimal popup layout.
+- Project signature: Double shot. Zero noise.
 - ZIP-only distribution.
 - Local preferences and open Shadow DOM support.
 - Live playback validation pending.
