@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+- Separate intro, native credits skip and next-episode controls.
+- Preserve master switch and local settings.
+- Native credits detection requires live validation.
+
 ## 1.0.1
 - Target the next-episode play icon directly, with a native tile retry.
 - Require visible episode metadata before advancing.
